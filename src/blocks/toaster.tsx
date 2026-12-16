@@ -6,6 +6,7 @@ import type { Toast } from 'react-hot-toast/headless';
 import { Alert, type AlertClass, type AlertProps } from '../primitives/alert';
 import type { PlacementX, PlacementY } from '../primitives/placement';
 import { cn } from '../utils';
+import { toastAriaProps } from './toast-aria-props';
 
 type ToastTypeColor = Exclude<ToastType, 'custom' | 'blank'>;
 
@@ -56,7 +57,7 @@ export const Toaster = ({ directionX, directionY, kind, ...props }: ToasterProps
             key={toast.id}
             {...(kind ? { kind } : {})}
             {...(isAllowedTypeColor(toast) ? { color: toastColors[toast.type] } : {})}
-            {...toast.ariaProps}
+            {...toastAriaProps(toast)}
           >
             {toast.icon}
             {typeof toast.message === 'function' ? toast.message(toast) : toast.message}
