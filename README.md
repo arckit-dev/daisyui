@@ -6,7 +6,7 @@ DaisyUI/Tailwind component library with primitives, blocks, headless utilities, 
 [![npm downloads](https://img.shields.io/npm/dm/@arckit/daisyui)](https://www.npmjs.com/package/@arckit/daisyui)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/@arckit/daisyui)](https://bundlephobia.com/package/@arckit/daisyui)
 [![codecov](https://codecov.io/gh/arckit-dev/daisyui/graph/badge.svg)](https://codecov.io/gh/arckit-dev/daisyui)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 ## Table of Contents
 
