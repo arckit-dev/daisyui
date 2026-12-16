@@ -1,3 +1,10 @@
+## [1.2.3](https://github.com/arckit-dev/daisyui/compare/v1.2.2...v1.2.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* **toaster:** announce error toasts as alerts ([38702de](https://github.com/arckit-dev/daisyui/commit/38702de4b1e571c4ef4e9f57917b8425725ddda8))
+
 ## [1.2.2](https://github.com/arckit-dev/daisyui/compare/v1.2.1...v1.2.2) (2026-07-07)
 
 
